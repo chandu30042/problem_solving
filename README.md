@@ -56,4 +56,13 @@
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/chandu30042/problem_solving/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0231-power-of-two](https://github.com/chandu30042/problem_solving/tree/master/0231-power-of-two) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/chandu30042/problem_solving/tree/master/0231-power-of-two) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/chandu30042/problem_solving/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
