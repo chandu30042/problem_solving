@@ -4,6 +4,7 @@
 ## String
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/chandu30042/problem_solving/tree/master/0844-backspace-string-compare) |
 | [1844-replace-all-digits-with-characters](https://github.com/chandu30042/problem_solving/tree/master/1844-replace-all-digits-with-characters) |
 | [2390-removing-stars-from-a-string](https://github.com/chandu30042/problem_solving/tree/master/2390-removing-stars-from-a-string) |
 ## Array
@@ -20,6 +21,7 @@
 |  |
 | ------- |
 | [0826-most-profit-assigning-work](https://github.com/chandu30042/problem_solving/tree/master/0826-most-profit-assigning-work) |
+| [0844-backspace-string-compare](https://github.com/chandu30042/problem_solving/tree/master/0844-backspace-string-compare) |
 ## Binary Search
 |  |
 | ------- |
@@ -31,9 +33,11 @@
 ## Stack
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/chandu30042/problem_solving/tree/master/0844-backspace-string-compare) |
 | [2390-removing-stars-from-a-string](https://github.com/chandu30042/problem_solving/tree/master/2390-removing-stars-from-a-string) |
 ## Simulation
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/chandu30042/problem_solving/tree/master/0844-backspace-string-compare) |
 | [2390-removing-stars-from-a-string](https://github.com/chandu30042/problem_solving/tree/master/2390-removing-stars-from-a-string) |
 <!---LeetCode Topics End-->
