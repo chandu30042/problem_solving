@@ -62,6 +62,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0190-reverse-bits](https://github.com/chandu30042/problem_solving/tree/master/0190-reverse-bits) |
 | [0231-power-of-two](https://github.com/chandu30042/problem_solving/tree/master/0231-power-of-two) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/chandu30042/problem_solving/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/chandu30042/problem_solving/tree/master/3370-smallest-number-with-all-set-bits) |
@@ -69,4 +70,8 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/chandu30042/problem_solving/tree/master/0231-power-of-two) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0190-reverse-bits](https://github.com/chandu30042/problem_solving/tree/master/0190-reverse-bits) |
 <!---LeetCode Topics End-->
