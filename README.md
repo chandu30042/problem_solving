@@ -11,6 +11,7 @@
 |  |
 | ------- |
 | [0135-candy](https://github.com/chandu30042/problem_solving/tree/master/0135-candy) |
+| [0496-next-greater-element-i](https://github.com/chandu30042/problem_solving/tree/master/0496-next-greater-element-i) |
 | [0826-most-profit-assigning-work](https://github.com/chandu30042/problem_solving/tree/master/0826-most-profit-assigning-work) |
 ## Greedy
 |  |
@@ -33,6 +34,7 @@
 ## Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/chandu30042/problem_solving/tree/master/0496-next-greater-element-i) |
 | [0844-backspace-string-compare](https://github.com/chandu30042/problem_solving/tree/master/0844-backspace-string-compare) |
 | [2390-removing-stars-from-a-string](https://github.com/chandu30042/problem_solving/tree/master/2390-removing-stars-from-a-string) |
 ## Simulation
@@ -40,4 +42,12 @@
 | ------- |
 | [0844-backspace-string-compare](https://github.com/chandu30042/problem_solving/tree/master/0844-backspace-string-compare) |
 | [2390-removing-stars-from-a-string](https://github.com/chandu30042/problem_solving/tree/master/2390-removing-stars-from-a-string) |
+## Hash Table
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/chandu30042/problem_solving/tree/master/0496-next-greater-element-i) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/chandu30042/problem_solving/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
