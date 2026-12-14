@@ -58,11 +58,13 @@
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/chandu30042/problem_solving/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0231-power-of-two](https://github.com/chandu30042/problem_solving/tree/master/0231-power-of-two) |
+| [3370-smallest-number-with-all-set-bits](https://github.com/chandu30042/problem_solving/tree/master/3370-smallest-number-with-all-set-bits) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/chandu30042/problem_solving/tree/master/0231-power-of-two) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/chandu30042/problem_solving/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
+| [3370-smallest-number-with-all-set-bits](https://github.com/chandu30042/problem_solving/tree/master/3370-smallest-number-with-all-set-bits) |
 ## Recursion
 |  |
 | ------- |
