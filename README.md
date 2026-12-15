@@ -14,6 +14,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/chandu30042/problem_solving/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0485-max-consecutive-ones](https://github.com/chandu30042/problem_solving/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/chandu30042/problem_solving/tree/master/0496-next-greater-element-i) |
+| [0645-set-mismatch](https://github.com/chandu30042/problem_solving/tree/master/0645-set-mismatch) |
 | [0826-most-profit-assigning-work](https://github.com/chandu30042/problem_solving/tree/master/0826-most-profit-assigning-work) |
 | [1470-shuffle-the-array](https://github.com/chandu30042/problem_solving/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/chandu30042/problem_solving/tree/master/1929-concatenation-of-array) |
@@ -39,6 +40,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0645-set-mismatch](https://github.com/chandu30042/problem_solving/tree/master/0645-set-mismatch) |
 | [0826-most-profit-assigning-work](https://github.com/chandu30042/problem_solving/tree/master/0826-most-profit-assigning-work) |
 ## Stack
 |  |
@@ -59,6 +61,7 @@
 | [0141-linked-list-cycle](https://github.com/chandu30042/problem_solving/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/chandu30042/problem_solving/tree/master/0142-linked-list-cycle-ii) |
 | [0496-next-greater-element-i](https://github.com/chandu30042/problem_solving/tree/master/0496-next-greater-element-i) |
+| [0645-set-mismatch](https://github.com/chandu30042/problem_solving/tree/master/0645-set-mismatch) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -74,6 +77,7 @@
 | ------- |
 | [0190-reverse-bits](https://github.com/chandu30042/problem_solving/tree/master/0190-reverse-bits) |
 | [0231-power-of-two](https://github.com/chandu30042/problem_solving/tree/master/0231-power-of-two) |
+| [0645-set-mismatch](https://github.com/chandu30042/problem_solving/tree/master/0645-set-mismatch) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/chandu30042/problem_solving/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/chandu30042/problem_solving/tree/master/3370-smallest-number-with-all-set-bits) |
 ## Recursion
