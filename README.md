@@ -25,6 +25,7 @@
 | ------- |
 | [0826-most-profit-assigning-work](https://github.com/chandu30042/problem_solving/tree/master/0826-most-profit-assigning-work) |
 | [0844-backspace-string-compare](https://github.com/chandu30042/problem_solving/tree/master/0844-backspace-string-compare) |
+| [0876-middle-of-the-linked-list](https://github.com/chandu30042/problem_solving/tree/master/0876-middle-of-the-linked-list) |
 ## Binary Search
 |  |
 | ------- |
@@ -74,4 +75,8 @@
 |  |
 | ------- |
 | [0190-reverse-bits](https://github.com/chandu30042/problem_solving/tree/master/0190-reverse-bits) |
+## Linked List
+|  |
+| ------- |
+| [0876-middle-of-the-linked-list](https://github.com/chandu30042/problem_solving/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
