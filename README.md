@@ -14,6 +14,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/chandu30042/problem_solving/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0496-next-greater-element-i](https://github.com/chandu30042/problem_solving/tree/master/0496-next-greater-element-i) |
 | [0826-most-profit-assigning-work](https://github.com/chandu30042/problem_solving/tree/master/0826-most-profit-assigning-work) |
+| [1470-shuffle-the-array](https://github.com/chandu30042/problem_solving/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/chandu30042/problem_solving/tree/master/1929-concatenation-of-array) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/chandu30042/problem_solving/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 ## Greedy
