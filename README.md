@@ -4,12 +4,14 @@
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/chandu30042/problem_solving/tree/master/0014-longest-common-prefix) |
 | [0844-backspace-string-compare](https://github.com/chandu30042/problem_solving/tree/master/0844-backspace-string-compare) |
 | [1844-replace-all-digits-with-characters](https://github.com/chandu30042/problem_solving/tree/master/1844-replace-all-digits-with-characters) |
 | [2390-removing-stars-from-a-string](https://github.com/chandu30042/problem_solving/tree/master/2390-removing-stars-from-a-string) |
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/chandu30042/problem_solving/tree/master/0014-longest-common-prefix) |
 | [0135-candy](https://github.com/chandu30042/problem_solving/tree/master/0135-candy) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/chandu30042/problem_solving/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0485-max-consecutive-ones](https://github.com/chandu30042/problem_solving/tree/master/0485-max-consecutive-ones) |
@@ -117,4 +119,8 @@
 | ------- |
 | [0509-fibonacci-number](https://github.com/chandu30042/problem_solving/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/chandu30042/problem_solving/tree/master/1137-n-th-tribonacci-number) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/chandu30042/problem_solving/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
