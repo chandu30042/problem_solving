@@ -1,8 +1,6 @@
 class Solution:
     d={}
     def tribonacci(self, n: int) -> int:
-        if n in self.d:
-            trib=self.d[n]
         if n==0:
             return 0
         if n==1:
