@@ -71,6 +71,7 @@
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/chandu30042/problem_solving/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0231-power-of-two](https://github.com/chandu30042/problem_solving/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/chandu30042/problem_solving/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/chandu30042/problem_solving/tree/master/0509-fibonacci-number) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/chandu30042/problem_solving/tree/master/3370-smallest-number-with-all-set-bits) |
 ## Bit Manipulation
@@ -86,6 +87,7 @@
 | ------- |
 | [0206-reverse-linked-list](https://github.com/chandu30042/problem_solving/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/chandu30042/problem_solving/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/chandu30042/problem_solving/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/chandu30042/problem_solving/tree/master/0509-fibonacci-number) |
 ## Divide and Conquer
 |  |
