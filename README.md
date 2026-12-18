@@ -6,6 +6,7 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/chandu30042/problem_solving/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/chandu30042/problem_solving/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0079-word-search](https://github.com/chandu30042/problem_solving/tree/master/0079-word-search) |
 | [0844-backspace-string-compare](https://github.com/chandu30042/problem_solving/tree/master/0844-backspace-string-compare) |
 | [1844-replace-all-digits-with-characters](https://github.com/chandu30042/problem_solving/tree/master/1844-replace-all-digits-with-characters) |
 | [2390-removing-stars-from-a-string](https://github.com/chandu30042/problem_solving/tree/master/2390-removing-stars-from-a-string) |
@@ -15,6 +16,7 @@
 | [0014-longest-common-prefix](https://github.com/chandu30042/problem_solving/tree/master/0014-longest-common-prefix) |
 | [0039-combination-sum](https://github.com/chandu30042/problem_solving/tree/master/0039-combination-sum) |
 | [0078-subsets](https://github.com/chandu30042/problem_solving/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/chandu30042/problem_solving/tree/master/0079-word-search) |
 | [0135-candy](https://github.com/chandu30042/problem_solving/tree/master/0135-candy) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/chandu30042/problem_solving/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0200-number-of-islands](https://github.com/chandu30042/problem_solving/tree/master/0200-number-of-islands) |
@@ -135,9 +137,11 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/chandu30042/problem_solving/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0039-combination-sum](https://github.com/chandu30042/problem_solving/tree/master/0039-combination-sum) |
 | [0078-subsets](https://github.com/chandu30042/problem_solving/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/chandu30042/problem_solving/tree/master/0079-word-search) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/chandu30042/problem_solving/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/chandu30042/problem_solving/tree/master/0200-number-of-islands) |
 ## Breadth-First Search
 |  |
@@ -150,5 +154,6 @@
 ## Matrix
 |  |
 | ------- |
+| [0079-word-search](https://github.com/chandu30042/problem_solving/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/chandu30042/problem_solving/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
