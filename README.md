@@ -17,6 +17,7 @@
 | [0078-subsets](https://github.com/chandu30042/problem_solving/tree/master/0078-subsets) |
 | [0135-candy](https://github.com/chandu30042/problem_solving/tree/master/0135-candy) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/chandu30042/problem_solving/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0200-number-of-islands](https://github.com/chandu30042/problem_solving/tree/master/0200-number-of-islands) |
 | [0485-max-consecutive-ones](https://github.com/chandu30042/problem_solving/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/chandu30042/problem_solving/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/chandu30042/problem_solving/tree/master/0645-set-mismatch) |
@@ -134,4 +135,20 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/chandu30042/problem_solving/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0039-combination-sum](https://github.com/chandu30042/problem_solving/tree/master/0039-combination-sum) |
 | [0078-subsets](https://github.com/chandu30042/problem_solving/tree/master/0078-subsets) |
+## Depth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/chandu30042/problem_solving/tree/master/0200-number-of-islands) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/chandu30042/problem_solving/tree/master/0200-number-of-islands) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/chandu30042/problem_solving/tree/master/0200-number-of-islands) |
+## Matrix
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/chandu30042/problem_solving/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
