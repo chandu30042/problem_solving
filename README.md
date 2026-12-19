@@ -146,6 +146,7 @@
 | [0079-word-search](https://github.com/chandu30042/problem_solving/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/chandu30042/problem_solving/tree/master/0094-binary-tree-inorder-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/chandu30042/problem_solving/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/chandu30042/problem_solving/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0200-number-of-islands](https://github.com/chandu30042/problem_solving/tree/master/0200-number-of-islands) |
 ## Breadth-First Search
 |  |
@@ -153,6 +154,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/chandu30042/problem_solving/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/chandu30042/problem_solving/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/chandu30042/problem_solving/tree/master/0107-binary-tree-level-order-traversal-ii) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/chandu30042/problem_solving/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0200-number-of-islands](https://github.com/chandu30042/problem_solving/tree/master/0200-number-of-islands) |
 ## Union-Find
 |  |
@@ -170,6 +172,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/chandu30042/problem_solving/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/chandu30042/problem_solving/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/chandu30042/problem_solving/tree/master/0107-binary-tree-level-order-traversal-ii) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/chandu30042/problem_solving/tree/master/0111-minimum-depth-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -177,4 +180,5 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/chandu30042/problem_solving/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/chandu30042/problem_solving/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/chandu30042/problem_solving/tree/master/0107-binary-tree-level-order-traversal-ii) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/chandu30042/problem_solving/tree/master/0111-minimum-depth-of-binary-tree) |
 <!---LeetCode Topics End-->
