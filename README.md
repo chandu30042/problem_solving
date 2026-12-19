@@ -53,6 +53,7 @@
 ## Stack
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/chandu30042/problem_solving/tree/master/0094-binary-tree-inorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/chandu30042/problem_solving/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0496-next-greater-element-i](https://github.com/chandu30042/problem_solving/tree/master/0496-next-greater-element-i) |
 | [0844-backspace-string-compare](https://github.com/chandu30042/problem_solving/tree/master/0844-backspace-string-compare) |
@@ -143,6 +144,7 @@
 |  |
 | ------- |
 | [0079-word-search](https://github.com/chandu30042/problem_solving/tree/master/0079-word-search) |
+| [0094-binary-tree-inorder-traversal](https://github.com/chandu30042/problem_solving/tree/master/0094-binary-tree-inorder-traversal) |
 | [0200-number-of-islands](https://github.com/chandu30042/problem_solving/tree/master/0200-number-of-islands) |
 ## Breadth-First Search
 |  |
@@ -157,4 +159,12 @@
 | ------- |
 | [0079-word-search](https://github.com/chandu30042/problem_solving/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/chandu30042/problem_solving/tree/master/0200-number-of-islands) |
+## Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/chandu30042/problem_solving/tree/master/0094-binary-tree-inorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/chandu30042/problem_solving/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->
