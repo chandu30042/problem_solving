@@ -10,6 +10,7 @@
 | [0844-backspace-string-compare](https://github.com/chandu30042/problem_solving/tree/master/0844-backspace-string-compare) |
 | [1844-replace-all-digits-with-characters](https://github.com/chandu30042/problem_solving/tree/master/1844-replace-all-digits-with-characters) |
 | [2390-removing-stars-from-a-string](https://github.com/chandu30042/problem_solving/tree/master/2390-removing-stars-from-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chandu30042/problem_solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Array
 |  |
 | ------- |
@@ -32,6 +33,7 @@
 | ------- |
 | [0135-candy](https://github.com/chandu30042/problem_solving/tree/master/0135-candy) |
 | [0826-most-profit-assigning-work](https://github.com/chandu30042/problem_solving/tree/master/0826-most-profit-assigning-work) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chandu30042/problem_solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Two Pointers
 |  |
 | ------- |
@@ -50,6 +52,7 @@
 | ------- |
 | [0645-set-mismatch](https://github.com/chandu30042/problem_solving/tree/master/0645-set-mismatch) |
 | [0826-most-profit-assigning-work](https://github.com/chandu30042/problem_solving/tree/master/0826-most-profit-assigning-work) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chandu30042/problem_solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
 | ------- |
@@ -72,6 +75,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/chandu30042/problem_solving/tree/master/0142-linked-list-cycle-ii) |
 | [0496-next-greater-element-i](https://github.com/chandu30042/problem_solving/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/chandu30042/problem_solving/tree/master/0645-set-mismatch) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chandu30042/problem_solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -185,4 +189,8 @@
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/chandu30042/problem_solving/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/chandu30042/problem_solving/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/chandu30042/problem_solving/tree/master/0199-binary-tree-right-side-view) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chandu30042/problem_solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
