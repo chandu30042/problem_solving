@@ -7,6 +7,7 @@
 | [0014-longest-common-prefix](https://github.com/chandu30042/problem_solving/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/chandu30042/problem_solving/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0079-word-search](https://github.com/chandu30042/problem_solving/tree/master/0079-word-search) |
+| [0389-find-the-difference](https://github.com/chandu30042/problem_solving/tree/master/0389-find-the-difference) |
 | [0844-backspace-string-compare](https://github.com/chandu30042/problem_solving/tree/master/0844-backspace-string-compare) |
 | [1844-replace-all-digits-with-characters](https://github.com/chandu30042/problem_solving/tree/master/1844-replace-all-digits-with-characters) |
 | [2390-removing-stars-from-a-string](https://github.com/chandu30042/problem_solving/tree/master/2390-removing-stars-from-a-string) |
@@ -64,6 +65,7 @@
 | [0169-majority-element](https://github.com/chandu30042/problem_solving/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/chandu30042/problem_solving/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/chandu30042/problem_solving/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0389-find-the-difference](https://github.com/chandu30042/problem_solving/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/chandu30042/problem_solving/tree/master/0645-set-mismatch) |
 | [0826-most-profit-assigning-work](https://github.com/chandu30042/problem_solving/tree/master/0826-most-profit-assigning-work) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chandu30042/problem_solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -93,6 +95,7 @@
 | [0219-contains-duplicate-ii](https://github.com/chandu30042/problem_solving/tree/master/0219-contains-duplicate-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/chandu30042/problem_solving/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/chandu30042/problem_solving/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0389-find-the-difference](https://github.com/chandu30042/problem_solving/tree/master/0389-find-the-difference) |
 | [0496-next-greater-element-i](https://github.com/chandu30042/problem_solving/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/chandu30042/problem_solving/tree/master/0645-set-mismatch) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chandu30042/problem_solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -116,6 +119,7 @@
 | [0078-subsets](https://github.com/chandu30042/problem_solving/tree/master/0078-subsets) |
 | [0190-reverse-bits](https://github.com/chandu30042/problem_solving/tree/master/0190-reverse-bits) |
 | [0231-power-of-two](https://github.com/chandu30042/problem_solving/tree/master/0231-power-of-two) |
+| [0389-find-the-difference](https://github.com/chandu30042/problem_solving/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/chandu30042/problem_solving/tree/master/0645-set-mismatch) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/chandu30042/problem_solving/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/chandu30042/problem_solving/tree/master/3370-smallest-number-with-all-set-bits) |
