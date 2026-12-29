@@ -24,6 +24,7 @@
 | [0169-majority-element](https://github.com/chandu30042/problem_solving/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/chandu30042/problem_solving/tree/master/0200-number-of-islands) |
 | [0219-contains-duplicate-ii](https://github.com/chandu30042/problem_solving/tree/master/0219-contains-duplicate-ii) |
+| [0349-intersection-of-two-arrays](https://github.com/chandu30042/problem_solving/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/chandu30042/problem_solving/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/chandu30042/problem_solving/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/chandu30042/problem_solving/tree/master/0645-set-mismatch) |
@@ -44,18 +45,21 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/chandu30042/problem_solving/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/chandu30042/problem_solving/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/chandu30042/problem_solving/tree/master/0142-linked-list-cycle-ii) |
+| [0349-intersection-of-two-arrays](https://github.com/chandu30042/problem_solving/tree/master/0349-intersection-of-two-arrays) |
 | [0826-most-profit-assigning-work](https://github.com/chandu30042/problem_solving/tree/master/0826-most-profit-assigning-work) |
 | [0844-backspace-string-compare](https://github.com/chandu30042/problem_solving/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/chandu30042/problem_solving/tree/master/0876-middle-of-the-linked-list) |
 ## Binary Search
 |  |
 | ------- |
+| [0349-intersection-of-two-arrays](https://github.com/chandu30042/problem_solving/tree/master/0349-intersection-of-two-arrays) |
 | [0826-most-profit-assigning-work](https://github.com/chandu30042/problem_solving/tree/master/0826-most-profit-assigning-work) |
 ## Sorting
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/chandu30042/problem_solving/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/chandu30042/problem_solving/tree/master/0169-majority-element) |
+| [0349-intersection-of-two-arrays](https://github.com/chandu30042/problem_solving/tree/master/0349-intersection-of-two-arrays) |
 | [0645-set-mismatch](https://github.com/chandu30042/problem_solving/tree/master/0645-set-mismatch) |
 | [0826-most-profit-assigning-work](https://github.com/chandu30042/problem_solving/tree/master/0826-most-profit-assigning-work) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chandu30042/problem_solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -83,6 +87,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/chandu30042/problem_solving/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/chandu30042/problem_solving/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/chandu30042/problem_solving/tree/master/0219-contains-duplicate-ii) |
+| [0349-intersection-of-two-arrays](https://github.com/chandu30042/problem_solving/tree/master/0349-intersection-of-two-arrays) |
 | [0496-next-greater-element-i](https://github.com/chandu30042/problem_solving/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/chandu30042/problem_solving/tree/master/0645-set-mismatch) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chandu30042/problem_solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
