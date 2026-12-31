@@ -27,6 +27,7 @@
 | [0219-contains-duplicate-ii](https://github.com/chandu30042/problem_solving/tree/master/0219-contains-duplicate-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/chandu30042/problem_solving/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/chandu30042/problem_solving/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0414-third-maximum-number](https://github.com/chandu30042/problem_solving/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/chandu30042/problem_solving/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/chandu30042/problem_solving/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/chandu30042/problem_solving/tree/master/0645-set-mismatch) |
@@ -66,6 +67,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/chandu30042/problem_solving/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/chandu30042/problem_solving/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/chandu30042/problem_solving/tree/master/0389-find-the-difference) |
+| [0414-third-maximum-number](https://github.com/chandu30042/problem_solving/tree/master/0414-third-maximum-number) |
 | [0645-set-mismatch](https://github.com/chandu30042/problem_solving/tree/master/0645-set-mismatch) |
 | [0826-most-profit-assigning-work](https://github.com/chandu30042/problem_solving/tree/master/0826-most-profit-assigning-work) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chandu30042/problem_solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
