@@ -31,6 +31,7 @@
 | [0414-third-maximum-number](https://github.com/chandu30042/problem_solving/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/chandu30042/problem_solving/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/chandu30042/problem_solving/tree/master/0496-next-greater-element-i) |
+| [0506-relative-ranks](https://github.com/chandu30042/problem_solving/tree/master/0506-relative-ranks) |
 | [0645-set-mismatch](https://github.com/chandu30042/problem_solving/tree/master/0645-set-mismatch) |
 | [0826-most-profit-assigning-work](https://github.com/chandu30042/problem_solving/tree/master/0826-most-profit-assigning-work) |
 | [1470-shuffle-the-array](https://github.com/chandu30042/problem_solving/tree/master/1470-shuffle-the-array) |
@@ -70,6 +71,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/chandu30042/problem_solving/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/chandu30042/problem_solving/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/chandu30042/problem_solving/tree/master/0414-third-maximum-number) |
+| [0506-relative-ranks](https://github.com/chandu30042/problem_solving/tree/master/0506-relative-ranks) |
 | [0645-set-mismatch](https://github.com/chandu30042/problem_solving/tree/master/0645-set-mismatch) |
 | [0826-most-profit-assigning-work](https://github.com/chandu30042/problem_solving/tree/master/0826-most-profit-assigning-work) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chandu30042/problem_solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -250,4 +252,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/chandu30042/problem_solving/tree/master/1791-find-center-of-star-graph) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0506-relative-ranks](https://github.com/chandu30042/problem_solving/tree/master/0506-relative-ranks) |
 <!---LeetCode Topics End-->
