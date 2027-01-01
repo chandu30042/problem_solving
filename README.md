@@ -59,6 +59,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/chandu30042/problem_solving/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/chandu30042/problem_solving/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/chandu30042/problem_solving/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0826-most-profit-assigning-work](https://github.com/chandu30042/problem_solving/tree/master/0826-most-profit-assigning-work) |
@@ -256,4 +257,8 @@
 |  |
 | ------- |
 | [0506-relative-ranks](https://github.com/chandu30042/problem_solving/tree/master/0506-relative-ranks) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/chandu30042/problem_solving/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
