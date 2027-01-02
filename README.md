@@ -9,6 +9,7 @@
 | [0079-word-search](https://github.com/chandu30042/problem_solving/tree/master/0079-word-search) |
 | [0389-find-the-difference](https://github.com/chandu30042/problem_solving/tree/master/0389-find-the-difference) |
 | [0844-backspace-string-compare](https://github.com/chandu30042/problem_solving/tree/master/0844-backspace-string-compare) |
+| [1796-second-largest-digit-in-a-string](https://github.com/chandu30042/problem_solving/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/chandu30042/problem_solving/tree/master/1844-replace-all-digits-with-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/chandu30042/problem_solving/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2390-removing-stars-from-a-string](https://github.com/chandu30042/problem_solving/tree/master/2390-removing-stars-from-a-string) |
@@ -105,6 +106,7 @@
 | [0389-find-the-difference](https://github.com/chandu30042/problem_solving/tree/master/0389-find-the-difference) |
 | [0496-next-greater-element-i](https://github.com/chandu30042/problem_solving/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/chandu30042/problem_solving/tree/master/0645-set-mismatch) |
+| [1796-second-largest-digit-in-a-string](https://github.com/chandu30042/problem_solving/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/chandu30042/problem_solving/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chandu30042/problem_solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/chandu30042/problem_solving/tree/master/3842-toggle-light-bulbs) |
